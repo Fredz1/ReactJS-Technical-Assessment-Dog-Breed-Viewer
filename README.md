@@ -21,7 +21,7 @@
 
 ```bash
 # clone your repo
-git clone <your-repo-url> dog-breed-viewer
+git clone https://github.com/Fredz1/ReactJS-Technical-Assessment-Dog-Breed-Viewer.git dog-breed-viewer
 cd dog-breed-viewer
 
 # install deps
